@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shadcaro Pty Ltd | Pest Control, Hygiene, Mining and Engineering Supply | Thabazimbi</title>
+<meta name="description" content="Shadcaro Pty Ltd is a 100% black-owned, female-led company in Thabazimbi offering pest control, industrial hygiene, and mining and engineering supply.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest: #0f5a2e;
+    --forest-deep: #0a3d20;
+    --teal: #1b8a9c;
+    --teal-soft: #e3f3f6;
+    --slate: #44546a;
+    --ink: #14231b;
+    --paper: #f6f9f7;
+    --line: #d5e3da;
+    --white: #ffffff;
+    --wa: #1faa59;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--white); line-height: 1.6; font-size: 17px; }
+  h1, h2, h3 { font-family: "Archivo", "Figtree", system-ui, sans-serif; line-height: 1.1; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+  .wrap { width: min(1100px, 100% - 40px); margin-inline: auto; }
+
+  header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  .brand { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+  .mark { width: 40px; height: 40px; border-radius: 50%; background: var(--teal); color: var(--white); display: grid; place-items: center; font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.15rem; border: 3px solid var(--forest); }
+  .brand-name { font-family: "Archivo", sans-serif; font-weight: 800; color: var(--forest); line-height: 1.05; }
+  .brand-name small { display: block; font-family: "Figtree", sans-serif; font-weight: 500; font-size: .7rem; color: var(--slate); letter-spacing: .04em; }
+  nav { display: none; gap: 22px; }
+  nav a { text-decoration: none; font-weight: 500; }
+  nav a:hover { color: var(--teal); }
+  @media (min-width: 860px) { nav { display: flex; } }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 10px; border: 2px solid transparent; font: 600 1rem "Figtree", sans-serif; text-decoration: none; cursor: pointer; transition: transform .15s ease, background .15s ease; }
+  .btn:active { transform: scale(.97); }
+  .btn-main { background: var(--forest); color: var(--white); }
+  .btn-main:hover { background: var(--forest-deep); }
+  .btn-light { background: var(--white); color: var(--forest-deep); }
+  .btn-light:hover { background: var(--teal-soft); }
+  .btn-wa { background: var(--wa); color: var(--white); }
+  .btn-wa:hover { background: #178a47; }
+  .btn-ghost { border-color: rgba(255,255,255,.7); color: var(--white); }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); }
+
+  .hero { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--forest-deep) 0%, var(--forest) 60%, #14704a 100%); color: var(--white); padding: 72px 0 84px; }
+  .hero::before { content: ""; position: absolute; right: -120px; top: -120px; width: 420px; height: 420px; border-radius: 50%; border: 48px solid rgba(27,138,156,.35); }
+  .hero::after { content: ""; position: absolute; right: 120px; bottom: -90px; width: 200px; height: 200px; border-radius: 50%; background: rgba(27,138,156,.28); }
+  .hero .wrap { position: relative; z-index: 1; }
+  .tag { display: inline-block; background: rgba(255,255,255,.14); padding: 6px 14px; border-radius: 999px; font-size: .85rem; font-weight: 600; letter-spacing: .03em; }
+  .hero h1 { margin-top: 18px; font-size: clamp(2.2rem, 7vw, 4.2rem); font-weight: 800; max-width: 17ch; }
+  .hero .lead { margin-top: 18px; max-width: 52ch; font-size: 1.12rem; opacity: .95; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .motto { margin-top: 30px; font-weight: 600; color: #bfeaf1; }
+
+  section { padding: 72px 0; }
+  .eyebrow { font-weight: 600; font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; color: var(--teal); }
+  .sec-title { margin-top: 8px; font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 800; color: var(--forest); }
+  .sec-intro { margin-top: 12px; max-width: 58ch; color: var(--slate); }
+
+  .grid { display: grid; gap: 18px; margin-top: 34px; }
+  @media (min-width: 700px) { .grid.two { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 980px) { .grid.four { grid-template-columns: repeat(4, 1fr); } }
+  .card { background: var(--paper); border: 2px solid var(--line); border-radius: 18px; padding: 26px; border-top: 6px solid var(--teal); }
+  .card .num { font-family: "Archivo", sans-serif; font-weight: 800; color: var(--teal); font-size: .95rem; }
+  .card h3 { margin-top: 6px; font-size: 1.3rem; color: var(--forest-deep); }
+  .card p { margin-top: 10px; font-size: .98rem; }
+
+  .supply { background: var(--teal-soft); }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .chip { background: var(--white); border: 2px solid var(--teal); color: var(--forest-deep); padding: 10px 18px; border-radius: 999px; font-weight: 600; }
+  .note { margin-top: 20px; color: var(--slate); max-width: 62ch; }
+
+  .stats { display: grid; gap: 16px; margin-top: 34px; grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 860px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+  .stat { border-radius: 18px; padding: 24px 18px; background: var(--forest); color: var(--white); text-align: center; }
+  .stat strong { display: block; font-family: "Archivo", sans-serif; font-weight: 800; font-size: 2rem; line-height: 1.1; }
+  .stat span { font-size: .92rem; opacity: .9; }
+  .about-text { margin-top: 28px; max-width: 70ch; }
+  .about-text p + p { margin-top: 14px; }
+  .values { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; list-style: none; }
+  .values li { background: var(--paper); border: 2px solid var(--line); border-radius: 10px; padding: 8px 16px; font-weight: 600; color: var(--forest); }
+
+  .mv { background: var(--slate); color: var(--white); }
+  .mv .eyebrow { color: #bfeaf1; }
+  .mv .sec-title { color: var(--white); }
+  .mv .grid { margin-top: 28px; }
+  .mv .card { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); border-top-color: #bfeaf1; }
+  .mv .card h3 { color: var(--white); }
+
+  .contact { background: var(--paper); }
+  .contact-grid { display: grid; gap: 28px; margin-top: 30px; }
+  @media (min-width: 900px) { .contact-grid { grid-template-columns: 1fr 1.3fr; align-items: start; } }
+  .details { display: grid; gap: 18px; }
+  .details div { border-left: 4px solid var(--teal); padding-left: 16px; }
+  .details dt { font-weight: 600; color: var(--forest); }
+  .details dd a { text-decoration: none; font-weight: 600; word-break: break-word; }
+  .details dd a:hover { text-decoration: underline; }
+  .map-box { border-radius: 18px; overflow: hidden; border: 2px solid var(--line); background: var(--white); }
+  .map-box iframe { display: block; width: 100%; height: 360px; border: 0; }
+  .map-foot { padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  .map-foot span { font-size: .95rem; }
+
+  footer { background: var(--forest-deep); color: #cfe6d8; padding: 34px 0 100px; font-size: .95rem; }
+  footer strong { color: var(--white); }
+  footer .credit { margin-top: 14px; font-size: .85rem; opacity: .75; }
+
+  .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.97); border-top: 1px solid var(--line); }
+  .dock .btn { flex: 1; padding: 13px 10px; }
+  @media (min-width: 860px) { .dock { display: none; } footer { padding-bottom: 34px; } }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Shadcaro Pty Ltd home">
+      <span class="mark" aria-hidden="true">S</span>
+      <span class="brand-name">SHADCARO PTY LTD<small>WE DELIVER EFFICIENTLY AND EFFECTIVELY</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#supply">Supply</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-main" href="tel:+27631549896">Call now</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag">Thabazimbi · 100% black-owned, female-led</span>
+      <h1>Pest control, hygiene and mining supply you can rely on.</h1>
+      <p class="lead">Shadcaro serves commercial, industrial, mining and engineering clients with registered structural pest control, industrial cleaning and the supply of mining and engineering equipment.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="https://wa.me/27631549896?text=Hi%20Shadcaro%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a quotation</a>
+        <a class="btn btn-ghost" href="tel:+27631549896">Call 063 154 9896</a>
+      </div>
+      <p class="motto">We deliver efficiently and effectively.</p>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 class="sec-title">Our services</h2>
+      <p class="sec-intro">Practical solutions for industrial, mining, engineering and commercial sites.</p>
+      <div class="grid four">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Pest control</h3>
+          <p>Specialised structural pest control, registered with the Department of Agriculture, to eradicate and prevent infestations in commercial and industrial settings.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Hygiene and industrial cleaning</h3>
+          <p>Cleaning services built for industrial environments, keeping sanitation standards high and operations running efficiently.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Mining and engineering supply</h3>
+          <p>General supply of mining and engineering equipment, with IT reselling (CISCO and HP) being added.</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>Civil engineering and construction</h3>
+          <p>End-to-end civil engineering, including project management, construction and facility management for infrastructure development.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="supply" class="supply">
+    <div class="wrap">
+      <p class="eyebrow">Products</p>
+      <h2 class="sec-title">Equipment and products we supply</h2>
+      <div class="chips">
+        <span class="chip">Drilling consumables</span>
+        <span class="chip">Mining consumables</span>
+        <span class="chip">Centrifugal pumps</span>
+        <span class="chip">Vertical spindle pumps</span>
+        <span class="chip">Groove couplings</span>
+        <span class="chip">Electrical tools and equipment</span>
+        <span class="chip">Rodent bait and bait boxes</span>
+      </div>
+      <p class="note">Looking for something specific? Send us your requirements and we will source it and send you a quotation.</p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="https://wa.me/27631549896?text=Hi%20Shadcaro%2C%20I%20am%20looking%20for%20the%20following%20product%3A%20" target="_blank" rel="noopener">Ask for a product</a>
+        <a class="btn btn-wa" href="mailto:mapula.lelaka@gmail.com?subject=Quotation%20request">Email a request</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="eyebrow">About us</p>
+      <h2 class="sec-title">A new name with deep experience</h2>
+      <div class="stats">
+        <div class="stat"><strong>2022</strong><span>Established</span></div>
+        <div class="stat"><strong>10+</strong><span>Years in supply chain and logistics</span></div>
+        <div class="stat"><strong>Level 1</strong><span>B-BBEE status</span></div>
+        <div class="stat"><strong>100%</strong><span>Black-owned, female-led</span></div>
+      </div>
+      <div class="about-text">
+        <p>Shadcaro Pty Ltd was founded by a director with more than ten years of professional experience in supply chain management, logistics and strategic sourcing, including cross-border (SADC) work.</p>
+        <p>She is registered with the Department of Agriculture as a qualified structural pest control provider. Our focus is cost saving and supporting your entire operation, with clear scoping, transparent communication and regular progress reporting.</p>
+      </div>
+      <ul class="values" aria-label="Our values">
+        <li>Honest and fair</li>
+        <li>Passion in everything we do</li>
+        <li>Right the first time</li>
+        <li>Respect</li>
+        <li>Integrity and transparency</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="mv">
+    <div class="wrap">
+      <p class="eyebrow">Purpose</p>
+      <h2 class="sec-title">Mission and vision</h2>
+      <div class="grid two">
+        <article class="card">
+          <h3>Our mission</h3>
+          <p>To give customers authentic, high-quality products and services that drive cost efficiency and operational excellence, through reliable delivery, transparency and a commitment to their needs.</p>
+        </article>
+        <article class="card">
+          <h3>Our vision</h3>
+          <p>To build long-term trust with clients and suppliers, deliver exceptional value and position Shadcaro as an industry leader, while empowering communities through reliable service and a successful female-led enterprise.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2 class="sec-title">Request a consultation or quotation</h2>
+      <div class="contact-grid">
+        <dl class="details">
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:+27631549896">063 154 9896</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:mapula.lelaka@gmail.com">mapula.lelaka@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Address</dt>
+            <dd>NCP Flat No 10, Burger Street, Thabazimbi</dd>
+          </div>
+        </dl>
+
+        <div class="map-box">
+          <iframe
+            title="Map showing Shadcaro Pty Ltd on Burger Street, Thabazimbi"
+            src="https://www.google.com/maps?q=NCP+Flat+10,+Burger+Street,+Thabazimbi,+South+Africa&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <div class="map-foot">
+            <span>Burger Street, Thabazimbi</span>
+            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination=NCP+Flat+10,+Burger+Street,+Thabazimbi,+South+Africa" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Shadcaro Pty Ltd</strong><br>
+    NCP Flat No 10, Burger Street, Thabazimbi<br>
+    <a href="tel:+27631549896">063 154 9896</a> · <a href="mailto:mapula.lelaka@gmail.com">mapula.lelaka@gmail.com</a>
+    <p class="credit">Demo preview by NovaWeb Atelier26</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-main" href="tel:+27631549896">Call</a>
+  <a class="btn btn-wa" href="https://wa.me/27631549896?text=Hi%20Shadcaro%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+</body>
+</html>
